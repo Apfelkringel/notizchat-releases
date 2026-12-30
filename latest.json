@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://api.github.com/repos/Apfelkringel/notizchat-releases/contents/notizchat.apk?ref=main",
+  "sha256": "6a0498c9f2cefe8e1e443b7c73f5837aba54c68cd41106c997703bc0e2c1ccce",
+  "sizeBytes": 1660435,
+  "notes": "1-Klick-Update direkt aus der App."
+}
