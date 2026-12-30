@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "apkUrl": "https://api.github.com/repos/Apfelkringel/notizchat-releases/contents/notizchat.apk?ref=main",
-  "sha256": "0b398717bd580be537fa2b0520ff168c494b1fc7e888199444acedcb4aacfe85",
-  "sizeBytes": 1756063,
-  "notes": "Dunkelmodus-Kontrast (5,13:1), Nach-unten-Button im Chat, Querformat-Kopf neben Kamera-Aussparung, Umlaut-Initialen und Kaltstart-Update-Cache"
+  "sha256": "6d79bdc0158be886ddfe5b4966dfbd168e41265670912cbbe7cb7b3f1d6f10a2",
+  "sizeBytes": 1756087,
+  "notes": "Eigenständiges Design in Warmem Papier & Terrakotta und neues Notizzettel-Icon"
 }
