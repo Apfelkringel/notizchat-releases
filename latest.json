@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
+  "versionCode": 10,
+  "versionName": "1.0.9",
   "apkUrl": "https://api.github.com/repos/Apfelkringel/notizchat-releases/contents/notizchat.apk?ref=main",
-  "sha256": "1ff189dc438dd8d5de3f674b702bdcc0a3a6784434e2184c9eeb9c60fbbfc105",
-  "sizeBytes": 1781351,
-  "notes": "Neue Chatansicht mit grünen Sprechblasen, direkter Suche und Filtern für angeheftete Boards und Entwürfe."
+  "sha256": "5ef797f886a2aa39390b9329a382938d6b30642a0d387215a5b0b5b72e40a506",
+  "sizeBytes": 1791719,
+  "notes": "Neun gezeichnete Motive für häufige Themen, eine ruhigere Chatliste und neue Illustrationen für leere Notizboards."
 }
