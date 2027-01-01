@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "apkUrl": "https://api.github.com/repos/Apfelkringel/notizchat-releases/contents/notizchat.apk?ref=main",
-  "sha256": "8897ac187b2eb0c22b8673797980d4463014eda5fba18493ec792f082e00f5c3",
-  "sizeBytes": 1763955,
-  "notes": "Mehr Platz für die Notizvorschau, farbige Initialen und eine ruhigere Chatansicht im hellen und dunklen Modus."
+  "sha256": "db4606f18e97b82f80abf34a8dc8d1c8cded321c63343f0a63b8ff7580c61ad2",
+  "sizeBytes": 1779239,
+  "notes": "Deine Boards haben jetzt farbige Bucheinbände. Über der Liste wechselt ein Bergsee mit dem App-Design zwischen Tag und Nacht. Nach der Suche landest du wieder an derselben Stelle."
 }
