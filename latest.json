@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
+  "versionCode": 11,
+  "versionName": "1.0.10",
   "apkUrl": "https://api.github.com/repos/Apfelkringel/notizchat-releases/contents/notizchat.apk?ref=main",
-  "sha256": "5ef797f886a2aa39390b9329a382938d6b30642a0d387215a5b0b5b72e40a506",
-  "sizeBytes": 1791719,
-  "notes": "Neun gezeichnete Motive für häufige Themen, eine ruhigere Chatliste und neue Illustrationen für leere Notizboards."
+  "sha256": "4a43daf87bd896278031b3985e8b4882630cf1cd9c735868d194976ab75b1930",
+  "sizeBytes": 1804003,
+  "notes": "Neue Tiermotive und Pastellfarben für deine Notizboards, kompaktere Sprechblasen und ein Chat-Hintergrund mit Kätzchen, Pfoten und Herzen."
 }
