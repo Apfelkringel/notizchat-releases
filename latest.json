@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apkUrl": "https://api.github.com/repos/Apfelkringel/notizchat-releases/contents/notizchat.apk?ref=main",
-  "sha256": "a053851eb26e824f712bedef4872045a259d640ad1a3999c2f599ede3c70d987",
-  "sizeBytes": 1766311,
-  "notes": "Editorial-Feinschliff: Squircle-Karten, Typografie, neue Icons und einzeilige Kopfzeile auch bei großer Schrift"
+  "sha256": "8897ac187b2eb0c22b8673797980d4463014eda5fba18493ec792f082e00f5c3",
+  "sizeBytes": 1763955,
+  "notes": "Mehr Platz für die Notizvorschau, farbige Initialen und eine ruhigere Chatansicht im hellen und dunklen Modus."
 }
